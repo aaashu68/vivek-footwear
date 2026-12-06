@@ -1,0 +1,6 @@
+{
+  "name": "Casa Valore — Luxury Footwear Atelier",
+  "description": "Casa Valore is an international luxury footwear brand showcase celebrating bespoke craftsmanship, Italian calfskin silhouettes, and timeless editorial design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
