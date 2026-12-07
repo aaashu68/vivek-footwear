@@ -225,16 +225,25 @@ export function ContactSection({
 
           {/* Interactive Google Maps Flagship Location */}
           <div className="lg:col-span-6">
-            <div className="mb-3 flex flex-col gap-1 text-xs text-[#6E665C] sm:flex-row sm:items-center sm:justify-between">
-              <span className="font-semibold uppercase tracking-[0.14em] text-[#111110]">
-                Flagship Location Map
-              </span>
-              {publicConfig.hours && <span>{publicConfig.hours}</span>}
+            <div className="mb-4 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <h3 className="font-serif text-2xl font-medium tracking-tight text-[#111110] md:text-3xl">
+                  Visit Our Store
+                </h3>
+                <p className="mt-1 text-sm text-[#4A443D]">
+                  Find Our Location and Visit Us
+                </p>
+              </div>
+              {publicConfig.hours && (
+                <span className="text-xs text-[#6E665C]">
+                  {publicConfig.hours}
+                </span>
+              )}
             </div>
             <Suspense
               fallback={
-                <div className="flex h-[340px] w-full items-center justify-center border border-[#E3DACB] bg-[#EFE9DF] text-xs uppercase tracking-[0.14em] text-[#6E665C]">
-                  Loading Flagship Map…
+                <div className="flex h-[380px] w-full items-center justify-center border border-[#E3DACB] bg-[#EFE9DF] text-xs uppercase tracking-[0.14em] text-[#6E665C] sm:h-[400px]">
+                  Loading Store Map…
                 </div>
               }
             >

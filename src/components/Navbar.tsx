@@ -10,7 +10,6 @@ interface NavbarProps {
   onNavigateHomeSection: (sectionId: string) => void;
   onOpenAboutPage: () => void;
   onOpenCollections: () => void;
-  hasQuotaBanner?: boolean;
 }
 
 export function Navbar({
@@ -19,7 +18,6 @@ export function Navbar({
   onNavigateHomeSection,
   onOpenAboutPage,
   onOpenCollections,
-  hasQuotaBanner = false,
 }: NavbarProps) {
   const instagramHref = getSafeExternalUrl(
     instagramUrl,
@@ -46,9 +44,7 @@ export function Navbar({
 
   return (
     <header
-      className={`fixed left-0 right-0 z-40 transition-colors duration-200 ${
-        hasQuotaBanner ? 'top-[40px]' : 'top-0'
-      } ${
+      className={`fixed top-0 left-0 right-0 z-40 transition-colors duration-200 ${
         isLightHeader
           ? 'bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#E3DACB] text-[#111110]'
           : 'bg-gradient-to-b from-black/70 to-transparent text-white'

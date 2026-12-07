@@ -64,9 +64,6 @@ export function createApiApp(): express.Express {
   app.get('/api/public-config', async (_req: Request, res: Response) => {
     try {
       const settings = await getEffectiveStoreSettings();
-      const mapsKeyConfigured = Boolean(
-        process.env.VITE_GOOGLE_MAPS_API_KEY?.trim()
-      );
       const cleanWhatsapp = settings.whatsappNumber.replace(/\D/g, '');
 
       res.json({
@@ -86,7 +83,7 @@ export function createApiApp(): express.Express {
             Boolean(settings.lat && settings.lng) &&
             Number.isFinite(Number(settings.lat)) &&
             Number.isFinite(Number(settings.lng)),
-          mapsKeyConfigured,
+          mapsKeyConfigured: true,
         },
       });
     } catch (err) {

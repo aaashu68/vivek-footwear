@@ -38,9 +38,6 @@ export default defineConfig(() => {
             if (id.includes('node_modules/motion/') || id.includes('node_modules/framer-motion/')) {
               return 'vendor-motion';
             }
-            if (id.includes('node_modules/@vis.gl/')) {
-              return 'vendor-maps';
-            }
             return undefined;
           },
         },
